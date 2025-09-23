@@ -3,7 +3,7 @@
 Clone the repository and run the development server:
 
 ```bash
-git clone https://github.com/yourusername/your-nextjs-project.git
-cd your-nextjs-project
+git clone https://github.com/adhikanshgoel22/Jotion---Document-Management-System
+
 npm install
 npm run dev
